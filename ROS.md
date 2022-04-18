@@ -15,6 +15,7 @@
 ****ROS-Publisherand-Subscriber speech synthesis wiki!****
 
    Sample code and execution
+
        roscore
 
        rosrun rchomeedu_speech google_tts.py
